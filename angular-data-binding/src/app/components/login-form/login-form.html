@@ -1,4 +1,7 @@
 <h3>Login</h3>
+@if(unAuthMessage!==''){
+    <div>{{unAuthMessage}}</div>
+}
 <form [formGroup]="loginForm" (ngSubmit)="onSubmitLoginFrom()">
     <input class="input-text"  type="text" placeholder="User Name" formControlName="userName"
     [ngClass]="userName.touched && userName.invalid?'input-text_invalid':''">
